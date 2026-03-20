@@ -1,0 +1,339 @@
+/* views/css/style.css */
+:root {
+    --primary-red: #E62727;
+    --bg-cream: #F3F2EC;
+    --info-blue: #1E93AB;
+    --dark: #1f2d3d;
+    --white: #ffffff;
+    --shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background: var(--white);
+    scroll-behavior: smooth;
+    color: var(--dark);
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    background: var(--white);
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primary-red);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: default;
+}
+
+.logo i {
+    color: var(--info-blue);
+    font-size: 2.2rem;
+}
+
+.nav-btn {
+    background: var(--primary-red);
+    color: white;
+    padding: 10px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-btn:hover {
+    background: var(--dark);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(230, 39, 39, 0.3);
+}
+
+/* HERO SECTION */
+.hero-section {
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url('https://images.unsplash.com/photo-1505151231853-469a4892c906?q=80&w=2070');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.hero-content h1 {
+    font-size: 4.2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    animation: fadeInDown 1s ease;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    max-width: 750px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+    animation: fadeIn 1.5s ease;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: var(--primary-red);
+    color: white;
+    padding: 18px 45px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: 0.3s;
+    border: 2px solid transparent;
+}
+
+.hero-btn:hover {
+    background: transparent;
+    border-color: white;
+    transform: scale(1.05);
+}
+
+/* ROLES / FEATURES SECTION */
+.features {
+    padding: 100px 10%;
+    background: var(--bg-cream);
+}
+
+.features h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+    position: relative;
+}
+
+.features h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: var(--primary-red);
+    margin: 15px auto;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.role-card {
+    background: white;
+    padding: 50px 30px;
+    border-radius: 12px;
+    text-align: center;
+    flex: 1;
+    min-width: 280px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: 0.4s;
+    border-bottom: 4px solid transparent;
+}
+
+.role-card:hover {
+    transform: translateY(-15px);
+    border-bottom-color: var(--primary-red);
+    box-shadow: var(--shadow);
+}
+
+.role-card i {
+    font-size: 3.5rem;
+    color: var(--info-blue);
+    margin-bottom: 25px;
+}
+
+.role-card h3 {
+    color: var(--primary-red);
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.role-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* ABOUT SECTION */
+.about {
+    padding: 100px 15%;
+    text-align: center;
+    background: var(--white);
+}
+
+.about h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+.about p {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* FOOTER */
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 60px 10% 30px;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px 0;
+    opacity: 0.8;
+}
+
+/* ANIMATIONS */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+    .hero-content h1 { font-size: 2.5rem; }
+    .nav-btn { display: none; } /* Hide on small mobile for cleaner UI */
+}
+
+/*login.css*/
+/* views/css/style.css - Add these to your existing file */
+
+.login-container {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1505151231853-469a4892c906?q=80&w=2070');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.login-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    width: 400px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+/* Three-Option Toggle Switch Logic */
+.role-toggle {
+    display: flex;
+    background: var(--bg-cream);
+    padding: 5px;
+    border-radius: 50px;
+    margin-bottom: 30px;
+    border: 1px solid #ddd;
+}
+
+.role-toggle input { display: none; }
+
+.role-toggle label {
+    flex: 1;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.role-toggle input:checked + label {
+    background: var(--primary-red);
+    color: white;
+    box-shadow: 0 4px 10px rgba(230, 39, 39, 0.3);
+}
+
+/* Input Styling with Icons */
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--info-blue);
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 12px 12px 45px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: var(--info-blue);
+    box-shadow: 0 0 5px rgba(30, 147, 171, 0.2);
+}
+
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background: #212529;
+    color: white;
+    padding: 20px 10px;
+}
+
+.sidebar a {
+    color: #adb5bd;
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #343a40;
+    color: white;
+    border-radius: 5px;
+}
+
+.stat-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    padding: 20px;
+}
